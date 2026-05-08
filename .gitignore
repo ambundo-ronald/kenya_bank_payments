@@ -1,0 +1,17 @@
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+node_modules/
+.DS_Store
+Thumbs.db
+sites/
+logs/
+env/
+venv/
+.env

@@ -1,0 +1,26 @@
+{
+ "actions": [],
+ "autoname": "KBCL-.YY.-.MM.-.######",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": ["provider", "processed", "transaction", "payload", "error"],
+ "fields": [
+  {"fieldname": "provider", "fieldtype": "Link", "in_list_view": 1, "label": "Provider", "options": "Kenya Bank Provider", "reqd": 1},
+  {"default": "0", "fieldname": "processed", "fieldtype": "Check", "in_list_view": 1, "label": "Processed"},
+  {"fieldname": "transaction", "fieldtype": "Link", "in_list_view": 1, "label": "Transaction", "options": "Kenya Bank Transaction"},
+  {"fieldname": "payload", "fieldtype": "Code", "label": "Payload", "options": "JSON", "read_only": 1},
+  {"fieldname": "error", "fieldtype": "Code", "label": "Error", "read_only": 1}
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "module": "Kenya Bank Payments",
+ "name": "Kenya Bank Callback Log",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+  {"read": 1, "role": "Accounts Manager"}
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

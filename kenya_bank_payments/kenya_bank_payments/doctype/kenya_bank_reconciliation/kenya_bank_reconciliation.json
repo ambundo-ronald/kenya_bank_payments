@@ -1,0 +1,26 @@
+{
+ "actions": [],
+ "autoname": "KBREC-.YY.-.MM.-.######",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": ["transaction", "customer", "submit_payment_entry", "payment_entry"],
+ "fields": [
+  {"fieldname": "transaction", "fieldtype": "Link", "in_list_view": 1, "label": "Transaction", "options": "Kenya Bank Transaction", "reqd": 1},
+  {"fieldname": "customer", "fieldtype": "Link", "label": "Customer", "options": "Customer"},
+  {"default": "1", "fieldname": "submit_payment_entry", "fieldtype": "Check", "label": "Submit Payment Entry"},
+  {"fieldname": "payment_entry", "fieldtype": "Link", "label": "Payment Entry", "options": "Payment Entry", "read_only": 1}
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "module": "Kenya Bank Payments",
+ "name": "Kenya Bank Reconciliation",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "submit": 1, "write": 1},
+  {"create": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "Accounts Manager", "share": 1, "submit": 1, "write": 1}
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

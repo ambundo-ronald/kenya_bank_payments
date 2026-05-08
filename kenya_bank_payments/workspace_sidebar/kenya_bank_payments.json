@@ -1,0 +1,15 @@
+{
+ "category": "Modules",
+ "color": "green",
+ "doctype": "Workspace Sidebar Item",
+ "icon": "money-coins-1",
+ "idx": 0,
+ "is_standard": 1,
+ "label": "Kenya Bank Payments",
+ "module": "Kenya Bank Payments",
+ "name": "Kenya Bank Payments",
+ "parent_page": "",
+ "public": 1,
+ "route": "kenya-bank-payments",
+ "type": "Link"
+}

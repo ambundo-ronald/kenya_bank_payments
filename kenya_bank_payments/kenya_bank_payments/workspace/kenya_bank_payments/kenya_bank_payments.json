@@ -1,0 +1,37 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h3\\\">Kenya Bank Payments</span>\",\"col\":12}},{\"id\":\"shortcuts\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Shortcuts</span>\",\"col\":12}},{\"id\":\"provider\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Kenya Bank Provider\",\"col\":3}},{\"id\":\"transactions\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Kenya Bank Transaction\",\"col\":3}},{\"id\":\"reconciliation\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Kenya Bank Reconciliation\",\"col\":3}},{\"id\":\"logs\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Kenya Bank Callback Log\",\"col\":3}},{\"id\":\"cards\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"config-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Configuration\",\"col\":4}},{\"id\":\"payments-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Payments\",\"col\":4}},{\"id\":\"accounting-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Accounting\",\"col\":4}}]",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "money-coins-1",
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Kenya Bank Payments",
+ "links": [
+  {"hidden": 0, "is_query_report": 0, "label": "Configuration", "link_count": 1, "link_type": "DocType", "type": "Card Break"},
+  {"hidden": 0, "is_query_report": 0, "label": "Kenya Bank Provider", "link_count": 0, "link_to": "Kenya Bank Provider", "link_type": "DocType", "type": "Link"},
+  {"hidden": 0, "is_query_report": 0, "label": "Payments", "link_count": 2, "link_type": "DocType", "type": "Card Break"},
+  {"hidden": 0, "is_query_report": 0, "label": "Kenya Bank Transaction", "link_count": 0, "link_to": "Kenya Bank Transaction", "link_type": "DocType", "type": "Link"},
+  {"hidden": 0, "is_query_report": 0, "label": "Kenya Bank Callback Log", "link_count": 0, "link_to": "Kenya Bank Callback Log", "link_type": "DocType", "type": "Link"},
+  {"hidden": 0, "is_query_report": 0, "label": "Accounting", "link_count": 2, "link_type": "DocType", "type": "Card Break"},
+  {"hidden": 0, "is_query_report": 0, "label": "Kenya Bank Reconciliation", "link_count": 0, "link_to": "Kenya Bank Reconciliation", "link_type": "DocType", "type": "Link"},
+  {"hidden": 0, "is_query_report": 0, "label": "Payment Entry", "link_count": 0, "link_to": "Payment Entry", "link_type": "DocType", "type": "Link"}
+ ],
+ "module": "Kenya Bank Payments",
+ "name": "Kenya Bank Payments",
+ "number_cards": [],
+ "parent_page": "",
+ "public": 1,
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {"color": "Blue", "doc_view": "List", "label": "Kenya Bank Provider", "link_to": "Kenya Bank Provider", "stats_filter": "[]", "type": "DocType"},
+  {"color": "Green", "doc_view": "List", "label": "Kenya Bank Transaction", "link_to": "Kenya Bank Transaction", "stats_filter": "[]", "type": "DocType"},
+  {"color": "Orange", "doc_view": "List", "label": "Kenya Bank Reconciliation", "link_to": "Kenya Bank Reconciliation", "stats_filter": "[]", "type": "DocType"},
+  {"color": "Grey", "doc_view": "List", "label": "Kenya Bank Callback Log", "link_to": "Kenya Bank Callback Log", "stats_filter": "[]", "type": "DocType"}
+ ],
+ "title": "Kenya Bank Payments"
+}
